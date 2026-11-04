@@ -1,0 +1,17 @@
+[package]
+name = "PingLine"
+version = "1.1.0"
+edition = "2024"
+
+[dependencies]
+bytes = "1.12.1"
+chrono = "0.4.45"
+colored = "3.1.1"
+crossterm = "0.29.0"
+image = "0.25.10"
+roxmltree = "0.20"
+reqwest = { version = "0.13.5", features = ["blocking", "json", "query"] }
+serde_json = "1.0.154"
+url = "2.5.8"
+scraper = "0.29.0"
+dirs = "7.0.0"

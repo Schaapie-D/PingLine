@@ -2,6 +2,9 @@
 A simple, cross-platform, TUI-based notification manager.
 ![Showcase](showcase.gif)
 
+> [!NOTE]
+> Rewritten in Rust!
+
 ## Features
 - TUI-based
 - Cross-platform
@@ -20,9 +23,6 @@ A simple, cross-platform, TUI-based notification manager.
 - Atom 1.0
 
 ## Installation
-### Requirements
-- .NET 8
-
 ### Releases
 Pre-built binaries are available in the GitHub Releases tab.
 
@@ -30,19 +30,18 @@ Pre-built binaries are available in the GitHub Releases tab.
 ```
 git clone https://github.com/Schaapie-D2/PingLine.git
 cd PingLine/src
-dotnet build
-dotnet run
+cargo run
 ```
 
 ## Usage
-For adding new pings:
+For adding new notifiers:
 ```
-newping <type> <id>
+newnotifier <type> <id>
 ```
 Examples:
 ```
-newping youtube FavoriteYoutuber
-newping time WorkTime
+newnotifier youtube FavoriteYoutuber
+newnotifier time WorkTime
 ```
 Run `help` inside the application to see all commands.
 
