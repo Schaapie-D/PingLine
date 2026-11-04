@@ -260,7 +260,7 @@ fn save_path() -> PathBuf {
     dirs::config_dir()
         .expect("Could not find config directory")
         .join("PingLine")
-        .join("pingline.cfg.new")
+        .join("pingline.cfg")
 }
 
 pub fn write_i32(writer: &mut impl Write, value: i32) -> Result<(), Box<dyn std::error::Error>> {
