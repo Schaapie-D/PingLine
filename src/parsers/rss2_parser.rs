@@ -71,10 +71,7 @@ impl RSS2Parser {
             child_text(&channel, "link")
                 .expect("Channel does not have a link")
         );
-        self.channel_description = Some(
-            child_text(&channel, "description")
-                .expect("Channel does not have a description")
-        );
+        self.channel_description = child_text(&channel, "description");
 
         self.channel_image_url = child(&channel, "image")
             .and_then(|image| child_text(&image, "url"));

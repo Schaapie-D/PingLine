@@ -69,10 +69,7 @@ impl RSS1Parser {
             child_text(&channel, RSS_NAMESPACE, "link")
                 .expect("Channel does not have a link")
         );
-        self.channel_description = Some(
-            child_text(&channel, RSS_NAMESPACE, "description")
-                .expect("Channel does not have a description")
-        );
+        self.channel_description = child_text(&channel, RSS_NAMESPACE, "description");
 
         self.channel_image_url = child(&channel, RSS_NAMESPACE, "image")
             .and_then(|image| image.attribute((RDF_NAMESPACE, "resource")).and_then(|s| Some(s.to_string())));
